@@ -31,3 +31,20 @@ let somma= 0
 const sommaTot = numeri.forEach(n=> somma +=n)
 
 console.log(somma)
+
+//Esercizio 6
+
+const inc = numeri.map(n=> n * 3)
+
+console.log(inc)
+
+//Esercizio 7
+
+const arrayString = ['ciao', 'proviamo', 'se', 'funziona']
+
+const contStr = arrayString.map(str=> str.length)
+
+console.log(contStr)
+
+//Esercizio 8
+
